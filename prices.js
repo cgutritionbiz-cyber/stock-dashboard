@@ -1,5 +1,5 @@
 // auto-generated -- do not edit manually
-// updated: 2026-11-27 21:44
+// updated: 2026-11-30 01:39
 window.LIVE_PRICES = {
   "indices": {
     "TWII": {
@@ -7,10 +7,10 @@ window.LIVE_PRICES = {
       "flag": "🇹🇼",
       "code": "TWII",
       "region": "tw",
-      "price": 39308.08,
-      "prev": 39262.39,
-      "chg": 45.69,
-      "chg_pct": 0.12,
+      "price": 40691.57,
+      "prev": 39110.5,
+      "chg": 1581.07,
+      "chg_pct": 4.04,
       "ok": true,
       "ytd": null
     },
@@ -43,10 +43,10 @@ window.LIVE_PRICES = {
       "flag": "🇰🇷",
       "code": "KOSPI",
       "region": "kr",
-      "price": 4915.68,
-      "prev": 4740.2,
-      "chg": 175.48,
-      "chg_pct": 3.7,
+      "price": 5121.78,
+      "prev": 4910.15,
+      "chg": 211.63,
+      "chg_pct": 4.31,
       "ok": true,
       "ytd": null
     },
@@ -55,10 +55,10 @@ window.LIVE_PRICES = {
       "flag": "🇯🇵",
       "code": "N225",
       "region": "jp",
-      "price": 58711.11,
-      "prev": 57440.36,
-      "chg": 1270.75,
-      "chg_pct": 2.21,
+      "price": 59752.4,
+      "prev": 58717.48,
+      "chg": 1034.92,
+      "chg_pct": 1.76,
       "ok": true,
       "ytd": null
     },
@@ -91,10 +91,10 @@ window.LIVE_PRICES = {
       "flag": "🇭🇰",
       "code": "HSI",
       "region": "hk",
-      "price": 22694.77,
+      "price": 22808.02,
       "prev": 22226.88,
-      "chg": 467.89,
-      "chg_pct": 2.11,
+      "chg": 581.14,
+      "chg_pct": 2.61,
       "ok": true,
       "ytd": null
     }
@@ -112,7 +112,7 @@ window.LIVE_PRICES = {
       "chg": -120.7,
       "chg_pct": -6.14,
       "ok": true,
-      "fetch_note": "cache (2026-11-27 15:27)"
+      "fetch_note": "cache (2026-11-27 21:44)"
     },
     "8064": {
       "name": "東捷",
@@ -126,7 +126,7 @@ window.LIVE_PRICES = {
       "chg": -7.5,
       "chg_pct": -4.93,
       "ok": true,
-      "fetch_note": "cache (2026-11-27 15:27)"
+      "fetch_note": "cache (2026-11-27 21:44)"
     },
     "8027": {
       "name": "鈦昇",
@@ -143,6 +143,6 @@ window.LIVE_PRICES = {
       "err": "'currentTradingPeriod'"
     }
   },
-  "updated": "2026-11-27 21:44",
+  "updated": "2026-11-30 01:39",
   "ok": true
 };
