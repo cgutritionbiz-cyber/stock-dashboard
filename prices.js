@@ -1,5 +1,5 @@
 // auto-generated -- do not edit manually
-// updated: 2026-11-30 17:17
+// updated: 2026-12-01 03:20
 window.LIVE_PRICES = {
   "indices": {
     "TWII": {
@@ -7,10 +7,10 @@ window.LIVE_PRICES = {
       "flag": "🇹🇼",
       "code": "TWII",
       "region": "tw",
-      "price": 41119.55,
-      "prev": 39110.5,
-      "chg": 2009.05,
-      "chg_pct": 5.14,
+      "price": 42162.4,
+      "prev": 40933.34,
+      "chg": 1229.06,
+      "chg_pct": 3.0,
       "ok": true,
       "ytd": null
     },
@@ -19,10 +19,10 @@ window.LIVE_PRICES = {
       "flag": "🇺🇸",
       "code": "SPX",
       "region": "us",
-      "price": 7346.72,
+      "price": 7344.73,
       "prev": 7297.49,
-      "chg": 49.23,
-      "chg_pct": 0.67,
+      "chg": 47.24,
+      "chg_pct": 0.65,
       "ok": true,
       "ytd": null
     },
@@ -31,10 +31,10 @@ window.LIVE_PRICES = {
       "flag": "🇺🇸",
       "code": "IXIC",
       "region": "us",
-      "price": 24445.1,
+      "price": 24479.21,
       "prev": 24129.5,
-      "chg": 315.6,
-      "chg_pct": 1.31,
+      "chg": 349.71,
+      "chg_pct": 1.45,
       "ok": true,
       "ytd": null
     },
@@ -43,10 +43,10 @@ window.LIVE_PRICES = {
       "flag": "🇰🇷",
       "code": "KOSPI",
       "region": "kr",
-      "price": 5221.17,
-      "prev": 4910.15,
-      "chg": 311.02,
-      "chg_pct": 6.33,
+      "price": 5379.29,
+      "prev": 5158.87,
+      "chg": 220.42,
+      "chg_pct": 4.27,
       "ok": true,
       "ytd": null
     },
@@ -55,10 +55,10 @@ window.LIVE_PRICES = {
       "flag": "🇯🇵",
       "code": "N225",
       "region": "jp",
-      "price": 60070.75,
-      "prev": 58717.48,
-      "chg": 1353.27,
-      "chg_pct": 2.3,
+      "price": 60454.41,
+      "prev": 60040.63,
+      "chg": 413.78,
+      "chg_pct": 0.69,
       "ok": true,
       "ytd": null
     },
@@ -79,10 +79,10 @@ window.LIVE_PRICES = {
       "flag": "🇨🇳",
       "code": "SSEC",
       "region": "cn",
-      "price": 3674.49,
-      "prev": 3607.71,
-      "chg": 66.78,
-      "chg_pct": 1.85,
+      "price": 3665.22,
+      "prev": 3670.14,
+      "chg": -4.92,
+      "chg_pct": -0.13,
       "ok": true,
       "ytd": null
     },
@@ -91,10 +91,10 @@ window.LIVE_PRICES = {
       "flag": "🇭🇰",
       "code": "HSI",
       "region": "hk",
-      "price": 22902.43,
-      "prev": 22694.77,
-      "chg": 207.66,
-      "chg_pct": 0.92,
+      "price": 22734.44,
+      "prev": 22902.43,
+      "chg": -167.99,
+      "chg_pct": -0.73,
       "ok": true,
       "ytd": null
     }
@@ -112,7 +112,7 @@ window.LIVE_PRICES = {
       "chg": -120.7,
       "chg_pct": -6.14,
       "ok": true,
-      "fetch_note": "cache (2026-11-30 08:52)"
+      "fetch_note": "cache (2026-11-30 17:17)"
     },
     "8064": {
       "name": "東捷",
@@ -126,7 +126,7 @@ window.LIVE_PRICES = {
       "chg": -7.5,
       "chg_pct": -4.93,
       "ok": true,
-      "fetch_note": "cache (2026-11-30 08:52)"
+      "fetch_note": "cache (2026-11-30 17:17)"
     },
     "8027": {
       "name": "鈦昇",
@@ -143,6 +143,6 @@ window.LIVE_PRICES = {
       "err": "'currentTradingPeriod'"
     }
   },
-  "updated": "2026-11-30 17:17",
+  "updated": "2026-12-01 03:20",
   "ok": true
 };
