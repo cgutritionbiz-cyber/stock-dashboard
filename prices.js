@@ -1,5 +1,5 @@
 // auto-generated -- do not edit manually
-// updated: 2026-12-14 14:43
+// updated: 2026-12-14 23:08
 window.LIVE_PRICES = {
   "indices": {
     "TWII": {
@@ -19,10 +19,10 @@ window.LIVE_PRICES = {
       "flag": "🇺🇸",
       "code": "SPX",
       "region": "us",
-      "price": 7117.86,
+      "price": 6984.58,
       "prev": 7065.27,
-      "chg": 52.59,
-      "chg_pct": 0.74,
+      "chg": -80.69,
+      "chg_pct": -1.14,
       "ok": true,
       "ytd": null
     },
@@ -31,10 +31,10 @@ window.LIVE_PRICES = {
       "flag": "🇺🇸",
       "code": "IXIC",
       "region": "us",
-      "price": 23872.57,
+      "price": 23308.75,
       "prev": 23584.28,
-      "chg": 288.29,
-      "chg_pct": 1.22,
+      "chg": -275.53,
+      "chg_pct": -1.17,
       "ok": true,
       "ytd": null
     },
@@ -67,10 +67,10 @@ window.LIVE_PRICES = {
       "flag": "🇩🇪",
       "code": "DAX",
       "region": "eu",
-      "price": 25409.17,
+      "price": 25358.32,
       "prev": 25271.3,
-      "chg": 137.87,
-      "chg_pct": 0.55,
+      "chg": 87.02,
+      "chg_pct": 0.34,
       "ok": true,
       "ytd": null
     },
@@ -79,9 +79,9 @@ window.LIVE_PRICES = {
       "flag": "🇨🇳",
       "code": "SSEC",
       "region": "cn",
-      "price": 3632.58,
+      "price": 3632.59,
       "prev": 3628.31,
-      "chg": 4.27,
+      "chg": 4.28,
       "chg_pct": 0.12,
       "ok": true,
       "ytd": null
@@ -112,7 +112,7 @@ window.LIVE_PRICES = {
       "chg": -120.7,
       "chg_pct": -6.14,
       "ok": true,
-      "fetch_note": "cache (2026-12-14 08:47)"
+      "fetch_note": "cache (2026-12-14 14:43)"
     },
     "8064": {
       "name": "東捷",
@@ -126,7 +126,7 @@ window.LIVE_PRICES = {
       "chg": -7.5,
       "chg_pct": -4.93,
       "ok": true,
-      "fetch_note": "cache (2026-12-14 08:47)"
+      "fetch_note": "cache (2026-12-14 14:43)"
     },
     "8027": {
       "name": "鈦昇",
@@ -143,6 +143,6 @@ window.LIVE_PRICES = {
       "err": "'currentTradingPeriod'"
     }
   },
-  "updated": "2026-12-14 14:43",
+  "updated": "2026-12-14 23:08",
   "ok": true
 };
