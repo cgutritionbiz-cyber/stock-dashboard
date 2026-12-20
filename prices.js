@@ -1,5 +1,5 @@
 // auto-generated -- do not edit manually
-// updated: 2026-12-18 17:56
+// updated: 2026-12-20 22:54
 window.LIVE_PRICES = {
   "indices": {
     "TWII": {
@@ -19,10 +19,10 @@ window.LIVE_PRICES = {
       "flag": "🇺🇸",
       "code": "SPX",
       "region": "us",
-      "price": 7285.72,
+      "price": 7301.33,
       "prev": 7198.04,
-      "chg": 87.68,
-      "chg_pct": 1.22,
+      "chg": 103.29,
+      "chg_pct": 1.43,
       "ok": true,
       "ytd": null
     },
@@ -31,10 +31,10 @@ window.LIVE_PRICES = {
       "flag": "🇺🇸",
       "code": "IXIC",
       "region": "us",
-      "price": 24729.75,
+      "price": 24888.18,
       "prev": 24423.41,
-      "chg": 306.34,
-      "chg_pct": 1.25,
+      "chg": 464.77,
+      "chg_pct": 1.9,
       "ok": true,
       "ytd": null
     },
@@ -112,7 +112,7 @@ window.LIVE_PRICES = {
       "chg": -120.7,
       "chg_pct": -6.14,
       "ok": true,
-      "fetch_note": "cache (2026-12-18 11:31)"
+      "fetch_note": "cache (2026-12-18 17:56)"
     },
     "8064": {
       "name": "東捷",
@@ -126,7 +126,7 @@ window.LIVE_PRICES = {
       "chg": -7.5,
       "chg_pct": -4.93,
       "ok": true,
-      "fetch_note": "cache (2026-12-18 11:31)"
+      "fetch_note": "cache (2026-12-18 17:56)"
     },
     "8027": {
       "name": "鈦昇",
@@ -143,6 +143,6 @@ window.LIVE_PRICES = {
       "err": "'currentTradingPeriod'"
     }
   },
-  "updated": "2026-12-18 17:56",
+  "updated": "2026-12-20 22:54",
   "ok": true
 };
