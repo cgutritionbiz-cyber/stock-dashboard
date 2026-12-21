@@ -1,5 +1,5 @@
 // auto-generated -- do not edit manually
-// updated: 2026-12-21 06:02
+// updated: 2026-12-21 13:25
 window.LIVE_PRICES = {
   "indices": {
     "TWII": {
@@ -43,10 +43,10 @@ window.LIVE_PRICES = {
       "flag": "🇰🇷",
       "code": "KOSPI",
       "region": "kr",
-      "price": 5280.98,
+      "price": 5290.34,
       "prev": 5122.09,
-      "chg": 158.89,
-      "chg_pct": 3.1,
+      "chg": 168.25,
+      "chg_pct": 3.28,
       "ok": true,
       "ytd": null
     },
@@ -55,10 +55,10 @@ window.LIVE_PRICES = {
       "flag": "🇯🇵",
       "code": "N225",
       "region": "jp",
-      "price": 61445.58,
+      "price": 61438.76,
       "prev": 60384.88,
-      "chg": 1060.7,
-      "chg_pct": 1.76,
+      "chg": 1053.88,
+      "chg_pct": 1.75,
       "ok": true,
       "ytd": null
     },
@@ -67,10 +67,10 @@ window.LIVE_PRICES = {
       "flag": "🇩🇪",
       "code": "DAX",
       "region": "eu",
-      "price": 25464.88,
-      "prev": 25173.28,
-      "chg": 291.6,
-      "chg_pct": 1.16,
+      "price": 25790.45,
+      "prev": 25478.12,
+      "chg": 312.33,
+      "chg_pct": 1.23,
       "ok": true,
       "ytd": null
     },
@@ -79,10 +79,10 @@ window.LIVE_PRICES = {
       "flag": "🇨🇳",
       "code": "SSEC",
       "region": "cn",
-      "price": 3625.03,
+      "price": 3624.26,
       "prev": 3616.69,
-      "chg": 8.34,
-      "chg_pct": 0.23,
+      "chg": 7.57,
+      "chg_pct": 0.21,
       "ok": true,
       "ytd": null
     },
@@ -91,10 +91,10 @@ window.LIVE_PRICES = {
       "flag": "🇭🇰",
       "code": "HSI",
       "region": "hk",
-      "price": 22180.66,
+      "price": 22214.8,
       "prev": 22006.64,
-      "chg": 174.02,
-      "chg_pct": 0.79,
+      "chg": 208.16,
+      "chg_pct": 0.95,
       "ok": true,
       "ytd": null
     }
@@ -112,7 +112,7 @@ window.LIVE_PRICES = {
       "chg": -120.7,
       "chg_pct": -6.14,
       "ok": true,
-      "fetch_note": "cache (2026-12-20 22:54)"
+      "fetch_note": "cache (2026-12-21 06:02)"
     },
     "8064": {
       "name": "東捷",
@@ -126,7 +126,7 @@ window.LIVE_PRICES = {
       "chg": -7.5,
       "chg_pct": -4.93,
       "ok": true,
-      "fetch_note": "cache (2026-12-20 22:54)"
+      "fetch_note": "cache (2026-12-21 06:02)"
     },
     "8027": {
       "name": "鈦昇",
@@ -143,6 +143,6 @@ window.LIVE_PRICES = {
       "err": "'currentTradingPeriod'"
     }
   },
-  "updated": "2026-12-21 06:02",
+  "updated": "2026-12-21 13:25",
   "ok": true
 };
