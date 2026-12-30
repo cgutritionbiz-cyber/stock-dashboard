@@ -1,5 +1,5 @@
 // auto-generated -- do not edit manually
-// updated: 2026-12-29 20:32
+// updated: 2026-12-30 00:59
 window.LIVE_PRICES = {
   "indices": {
     "TWII": {
@@ -19,10 +19,10 @@ window.LIVE_PRICES = {
       "flag": "🇺🇸",
       "code": "SPX",
       "region": "us",
-      "price": 7396.42,
+      "price": 7393.4,
       "prev": 7419.22,
-      "chg": -22.8,
-      "chg_pct": -0.31,
+      "chg": -25.82,
+      "chg_pct": -0.35,
       "ok": true,
       "ytd": null
     },
@@ -31,10 +31,10 @@ window.LIVE_PRICES = {
       "flag": "🇺🇸",
       "code": "IXIC",
       "region": "us",
-      "price": 24940.58,
+      "price": 24936.33,
       "prev": 25083.94,
-      "chg": -143.36,
-      "chg_pct": -0.57,
+      "chg": -147.61,
+      "chg_pct": -0.59,
       "ok": true,
       "ytd": null
     },
@@ -43,10 +43,10 @@ window.LIVE_PRICES = {
       "flag": "🇰🇷",
       "code": "KOSPI",
       "region": "kr",
-      "price": 5238.44,
-      "prev": 5136.52,
-      "chg": 101.92,
-      "chg_pct": 1.98,
+      "price": 5168.06,
+      "prev": 5225.25,
+      "chg": -57.19,
+      "chg_pct": -1.09,
       "ok": true,
       "ytd": null
     },
@@ -55,10 +55,10 @@ window.LIVE_PRICES = {
       "flag": "🇯🇵",
       "code": "N225",
       "region": "jp",
-      "price": 60755.81,
-      "prev": 60010.18,
-      "chg": 745.63,
-      "chg_pct": 1.24,
+      "price": 60740.05,
+      "prev": 60707.72,
+      "chg": 32.33,
+      "chg_pct": 0.05,
       "ok": true,
       "ytd": null
     },
@@ -112,7 +112,7 @@ window.LIVE_PRICES = {
       "chg": -120.7,
       "chg_pct": -6.14,
       "ok": true,
-      "fetch_note": "cache (2026-12-29 13:50)"
+      "fetch_note": "cache (2026-12-29 20:32)"
     },
     "8064": {
       "name": "東捷",
@@ -126,7 +126,7 @@ window.LIVE_PRICES = {
       "chg": -7.5,
       "chg_pct": -4.93,
       "ok": true,
-      "fetch_note": "cache (2026-12-29 13:50)"
+      "fetch_note": "cache (2026-12-29 20:32)"
     },
     "8027": {
       "name": "鈦昇",
@@ -143,6 +143,6 @@ window.LIVE_PRICES = {
       "err": "'currentTradingPeriod'"
     }
   },
-  "updated": "2026-12-29 20:32",
+  "updated": "2026-12-30 00:59",
   "ok": true
 };
